@@ -4,9 +4,7 @@ Static stand-in for the current WordPress site (GoDaddy-hosted, "Yummy" theme). 
 
 ## Images
 
-All images are hotlinked from `https://saintadrianmeats.com/wp-content/...` (logo, favicon, contact banner, footer background, the three This Old Farm logos). Fonts come from Google Fonts.
-
-**Before cancelling the GoDaddy subscription, every image URL must be moved somewhere else and updated here.** Otherwise they all break at once.
+All images live in `images/`, copied from the old WordPress `wp-content` (logo, favicon, contact banner, footer background, the three This Old Farm logos). Fonts come from Google Fonts.
 
 ## Dropped from the WordPress site
 
