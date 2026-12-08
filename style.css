@@ -4,18 +4,17 @@ body{margin:0;background:#f9f9f9;color:#3a3a3a;font:16px/1.7 'Pontano Sans',sans
 a{color:#3a3a3a;text-decoration:none}
 a:hover{color:#cd9c42}
 h1,h2,h3,h4,h5{font-family:'Montserrat',sans-serif;line-height:1.3;margin:0 0 .6em}
-h1{font-size:60px}h3{font-size:36px}h4{font-size:20px}h5{font-size:1em}
+h1{font-size:40px}h3{font-size:28px;margin-top:2em}h4{font-size:20px}h5{font-size:1em}
 .wrapper{width:92%;max-width:1180px;margin:0 auto}
 .page-section{padding:100px 0}
 
 .about{background:#fff;color:#000;padding:1px 2em;margin:2em 0}
 .columns{display:flex;gap:2em}
 .columns>div{flex:1;text-align:center}
-.columns img{max-width:100%;height:auto;border-radius:1em}
-.columns .nr img{border-radius:0}
+.columns img{max-width:100%;height:auto}
 
 @media(max-width:700px){
-  h1{font-size:36px}h3{font-size:26px}
+  h1{font-size:30px}h3{font-size:22px}
   .columns{flex-direction:column;align-items:center}
   .page-section{padding:50px 0}
 }
