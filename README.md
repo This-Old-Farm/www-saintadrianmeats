@@ -4,8 +4,8 @@ Static stand-in for the current WordPress site (GoDaddy-hosted, "Yummy" theme). 
 
 ## Images
 
-All images live in `images/`, copied from the old WordPress `wp-content` (logo, favicon, contact banner, footer background, the three This Old Farm logos). Fonts come from Google Fonts.
+All images live in `images/`, copied from the old WordPress `wp-content` (favicon and the three This Old Farm logos; the Farm and Packing logos were converted to transparent PNGs). `cropped-StAdrians_SiteIdentity-Logo-01.png` is unused since the header was removed. Fonts come from Google Fonts.
 
 ## Dropped from the WordPress site
 
-Search box, back-to-top button, TrustedSite badge, emoji loader, Simple Download Monitor plugin, `wp-json`/feed/xmlrpc endpoints, all JavaScript.
+The header and footer bars, the Contact Us page (its phone number now lives in the closure message), search box, back-to-top button, TrustedSite badge, emoji loader, Simple Download Monitor plugin, `wp-json`/feed/xmlrpc endpoints, all JavaScript.
